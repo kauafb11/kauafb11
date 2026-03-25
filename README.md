@@ -27,4 +27,5 @@ Uma breve frase sobre você. Ex: "Sou apaixonado por tecnologia e focado em cria
 ---
 
 ## 📊 Estatísticas do GitHub
-![Estatísticas do Kauã](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-AQUI&show_icons=true&theme=radical)
+![Estatísticas do Kauã](https://github-readme-stats.vercel.app/api?username=kauafb11&show_icons=true&theme=radical)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=kauafb11&layout=compact&theme=radical)
